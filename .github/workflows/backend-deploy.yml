@@ -2,7 +2,7 @@ name: Deploy .NET 10 Backend
 
 on:
   push:
-    branches: [ "staging" ]
+    branches: [ "main" ]
 
 jobs:
   build-and-deploy:

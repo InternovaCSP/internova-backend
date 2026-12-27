@@ -2,9 +2,9 @@ name: .NET CI
 
 on:
   push:
-    branches: [ develop, staging ]
+    branches: [ develop, main ]
   pull_request:
-    branches: [ develop, staging ]
+    branches: [ develop, main ]
 
 jobs:
   build:
