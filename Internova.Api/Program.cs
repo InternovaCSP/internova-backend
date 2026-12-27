@@ -13,7 +13,7 @@ builder.Services.AddInfrastructure();
 
 var app = builder.Build();
 
-if (!app.Environment.IsEnvironment("Testing"))
+if (app.Environment.IsDevelopment())
 {
     var logger = app.Services.GetRequiredService<ILogger<Program>>();
     await DatabaseInitializer.InitializeAsync(app.Configuration, logger);
